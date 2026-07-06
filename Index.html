@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo da Pelota</title>
+    <style>
+        header {
+            background-color: #A4F1A4;
+            color: #184608;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        main {
+            background-color: #184608;
+            color: #A4F1A4;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        article{
+            display: flex;
+
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Mundo da Pelota</h1>
+        <p>Aqui iremos aprender sobre o basico do futebol!</p>
+    </header>
+    <main>
+        <article>
+
+            <img src="imagem-futebol.png"
+                alt="Ilustração vetorial em estilo plano (flat design) mostrando dois jogadores disputando uma partida de futebol em um gramado verde. O jogador em destaque veste uniforme verde e amarelo e corre em direção a uma bola de futebol no ar. Atrás dele, um jogador de uniforme azul e branco tenta alcançá-lo. Ao fundo, vê-se a arquibancada colorida de um estádio lotado sob uma grande estrutura em arco verde, com montanhas e o pôr do sol ao horizonte. A imagem utiliza uma paleta de tons de verde escuro e verde-claro.">
+            <div>
+                <h2>Primeiro ensino</h2>
+                <p class="artigo-autor"> Por: Renan Ocampos Ezequiel</p>
+                <p>Primeiro, ensinarei o basico sobre futebol que todos precisam saber para que consigam assistir a um jogo
+                    sem dificuldades!</p>
+                <button>👍 <span>0</span></button>
+                <button>👎​ <span>0</span></button>
+            </div>
+        </article>
+        <article>
+
+            <img src="imagem-partida.png"
+                alt="Ilustração estilizada de dois jogadores disputando a bola em um campo de futebol. O jogador da esquerda usa uniforme listrado azul e branco, e o da direita veste verde. Linhas de movimento brilhantes cercam a bola, e ao fundo aparecem a arquibancada e árvores sob um céu artístico.">
+            <div>
+                <h2>O que é futebol?</h2>
+                <p class="artigo-autor"> Por: Renan Ocampos Ezequiel</p>
+                <p>O futebol é um esporte disputado entre duas equipes com 11 jogadores cada. O objetivo é marcar mais gols que o adversário dentro do tempo da partida. (90 minutos, divididos em dois tempos de 45 minutos, com um intervalo de 15 minutos entre ele)</p>
+                <button>👍 <span>0</span></button>
+                <button>👎​ <span>0</span></button>
+            </div>
+        </article>
+
+
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", BotãoClicado);
+        function BotãoClicado() {
+            console.log("Fui Clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent --;
+                curtiu = false;
+            }
+        }
+    })
+
+
+</script>
+
+</html>
